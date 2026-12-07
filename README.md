@@ -1,14 +1,41 @@
-# 💫 About Me:
-Ingeniero informático y Estudiante del máster en Ingeniería del Software por la Universidad de Murcia.
+### Hi, I'm Jesús! 👾
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=asuliitoh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=asuliitoh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=asuliitoh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+----
 
----
-[![](https://visitcount.itsvg.in/api?id=asuliitoh&icon=2&color=6)](https://visitcount.itsvg.in)
+<div align="right">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+_"Computers perform repetitive tasks; people solve problems"_
+
+Nicole Forsgren, et al. (2018)
+
+</div>
+
+----
+ 
+![languages](https://img.shields.io/static/v1?label=&message=languages:&color=111&style=flat-square)
+![java](https://img.shields.io/static/v1?logo=openjdk&label=&message=java&color=36465D&logoColor=AAA&style=flat-square)
+![c++](https://img.shields.io/static/v1?logo=cplusplus&label=&message=c%2B%2B&color=36465D&logoColor=AAA&style=flat-square)
+![sql](https://img.shields.io/static/v1?logo=microsoft-sql-server&label=&message=sql&color=36465D&logoColor=AAA&style=flat-square)
+![c#](https://img.shields.io/static/v1?label=&message=c%23&color=36465D&logoColor=AAA&style=flat-square)
+![javascript](https://img.shields.io/static/v1?logo=javascript&label=&message=javascript&color=36465D&logoColor=AAA&style=flat-square)
+![typescript](https://img.shields.io/static/v1?logo=typescript&label=&message=typescript&color=36465D&logoColor=AAA&style=flat-square)
+&nbsp;&nbsp;&nbsp;
+![tools](https://img.shields.io/static/v1?label=&message=tools:&color=111&style=flat-square)
+![dotnet](https://img.shields.io/static/v1?logo=dotnet&label=&message=.net&color=36465D&logoColor=AAA&style=flat-square)
+![aspnetcore](https://img.shields.io/static/v1?logo=dotnet&label=&message=asp.net+core&color=36465D&logoColor=AAA&style=flat-square)
+![docker](https://img.shields.io/static/v1?logo=docker&label=&message=docker&color=36465D&logoColor=AAA&style=flat-square)
+![git](https://img.shields.io/static/v1?logo=git&label=&message=git&color=36465D&logoColor=AAA&style=flat-square)
+![postman](https://img.shields.io/static/v1?logo=postman&label=&message=postman&color=36465D&logoColor=AAA&style=flat-square)
+![sqlserver](https://img.shields.io/static/v1?logo=microsoft-sql-server&label=&message=sql+server&color=36465D&logoColor=AAA&style=flat-square)
+ 
+**Computer Engineer, Universidad de Murcia** &#12299;_graduated in Software Engineering_
+<br/>
+**Software Engineering Master's Student** &#12299;_at Universidad de Murcia_
+ 
+----
+ 
+<a href="mailto:jesussanchezz0004@gmail.com">
+  <img align="left" alt="Jesús's Email" width="20px" src="https://simpleicons.now.sh/gmail/495f7e" />
+</a>
+ 
+| &nbsp;&nbsp;&nbsp; Email : [jesussanchezz0004@gmail.com](mailto:jesussanchezz0004@gmail.com)
